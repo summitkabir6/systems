@@ -18,7 +18,7 @@
 
 I build the operational systems that turn raw traffic and customer data into reliable, measurable growth loops — automation, segmentation, multi-tool orchestration, and the measurement layer that tells me which numbers I can trust.
 
-These systems were built and run for **Gym Army** (a DTC fitness equipment brand) and **LockedIn** (its health, fitness, and accountability app). I'm the COO of Gym Army, and lead gtm and product at **LockedIn**. I build the systems myself in Apps Script, Python, SQL, Klaviyo, Lovable, Meta and PostHog.
+These systems were built and run for **Gym Army** (a DTC fitness equipment brand) and **LockedIn** (its health, fitness, and accountability app). I'm the COO of Gym Army, and lead GTM and product at **LockedIn**. I build the systems myself in Apps Script, Python, SQL, Klaviyo, Lovable, Meta and PostHog.
 
 This repo is about the systems, not a scorecard. Each system has four parts: how it runs, what it produced, what broke, and how I measure behaviour so I can build on top of it.
 
@@ -67,18 +67,17 @@ flowchart LR
 
 ## 💬 What I'd tell a reviewer first
 
-- Early newsletters and app promotions started as broad mass sends to large lists. Conversion was weak until I began segmenting by niche (recent orders, customer-service contacts, location, repeat customers) and adding form-based self-identification. The campaigns eventually felt more like a conversation than pure email marketing. The same pattern — single source of truth, hygiene rules, and source-of-truth decisions by question — is what I would apply to a City Launcher CRM and routing system.
+- Early newsletters and app promotions started as broad mass sends to large lists. Conversion was weak until I began segmenting by niche (recent orders, customer-service contacts, location, repeat customers) and adding form-based self-identification. The campaigns eventually felt more like a conversation than pure email marketing. The same pattern (one source of truth, list-hygiene rules, and a named source for every question) is what I now apply to every new channel before scaling spend.
 - I sent reactivation campaigns to exhausted lists after a stop recommendation. Those numbers are in the repo because I'd rather you see the cost than trust a polished story.
-- Attribution gaps remain: there is still no reliable link from a Shopify order back to the specific touchpoint (email, quiz, QR) that produced it, so "installs per order" is unmeasurable across most systems. Closing that gap (coupon codes or unique referrers per channel) is the first measurement layer I would extend so every City Launcher sees cost per signed team by city on one screen.
+- Attribution gaps remain: there is still no reliable link from a Shopify order back to the specific touchpoint (email, quiz, QR) that produced it, so "installs per order" is unmeasurable across most systems. Closing that gap (coupon codes or unique referrers per channel) is the next measurement layer I would build, so cost per acquired customer can be read by channel on one screen.
 
 ---
 
-## 🚀 What I would build first for a City Launcher playbook
+## 🚀 What I would build next
 
-The systems above are the foundation. For a multi-city launch model the same principles apply:
+The systems above are the foundation. The next steps follow the same principles:
 
-- CRM stages and routing so every new captain inquiry hits a defined path, with a named human approver before any automated reply.
-- Launch checklist template that a new launcher in a new city can clone and run on day one, including cities outside North America.
-- Weekly scorecard that leadership reads in one screen (signed teams, cost per signed team by city, bottleneck by stage).
-- Agents that stay in propose mode until acceptance rate justifies auto mode, each with consent and deliverability gates that fail safe (zero messages if the check fails).
-- Source-of-truth rules and a decision log so spend is judged by signed teams, not clicks, and every number used for a decision has a recorded source.
+- Order-level attribution: unique coupon codes or referrers per channel so every Shopify order maps back to the email, quiz, QR code or ad that produced it.
+- A weekly scorecard leadership can read on one screen: spend, cost per acquired customer and conversion by channel, and the biggest drop-off by funnel stage.
+- Agents that stay in propose mode until their acceptance rate justifies auto mode, each with consent and deliverability gates that fail safe (zero messages if a check fails).
+- A decision log so spend is judged by customers and revenue, not clicks, and every number used for a decision has a recorded source.
