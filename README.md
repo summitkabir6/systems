@@ -10,9 +10,11 @@
 ![Meta](https://img.shields.io/badge/Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![PostHog](https://img.shields.io/badge/PostHog-1D4AFF?style=for-the-badge&logo=posthog&logoColor=white)
 
-[Email automation](01-email-automation) · [Paid quiz funnel](02-paid-quiz-funnel) · [Order and QR touchpoints](03-order-and-qr-touchpoints) · [Measurement layer](04-measurement-layer)
+[Demo Video](https://github.com/user-attachments/assets/788536f7-f6d0-45f3-85b5-e012a9ed8a81) · [Email automation](01-email-automation) · [Paid quiz funnel](02-paid-quiz-funnel) · [Order and QR touchpoints](03-order-and-qr-touchpoints) · [Measurement layer](04-measurement-layer)
 
 </div>
+
+https://github.com/user-attachments/assets/788536f7-f6d0-45f3-85b5-e012a9ed8a81
 
 ---
 
